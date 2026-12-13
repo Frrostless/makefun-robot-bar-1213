@@ -1,9 +1,9 @@
 import os
 
 # Robot bar joke entry: writes the entry line to entry.txt.
-# Version v1.
+# Version v2.
 
-ENTRY = "A robot walks into a bar to forget its ex. \"You can't delete her,\" says the bartender. \"I know,\" says the robot. \"She has admin rights.\""
+ENTRY = "A robot walks into a bar and shows the bartender a photo. \"Have you seen this man? He promised to come back and finish building me.\""
 
 assert 1 <= len(ENTRY) <= 140, len(ENTRY)
 
